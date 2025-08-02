@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Structured Points Excel Format</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: bold;
+            border: 1px solid #ddd;
+        }
+        td {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            vertical-align: top;
+            line-height: 1.4;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        .download-btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+        .download-btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Structured Points in Excel Format</h1>
+        <button class="download-btn" onclick="downloadCSV()">Download as CSV</button>
+        
+        <table id="dataTable">
+            <thead>
+                <tr>
+                    <th>Questions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>(1) Cover pages: The cover pages shall be of adequate thickness (minimum hundred GSM quality) and shall be white in colour with no patterns.</td></tr>
+                <tr><td>(a) Front cover pages:</td></tr>
+                <tr><td>(1) Front outside cover page shall contain issue and issuer details, details of selling shareholders in tabular format along with their average cost of acquisition and offer for sale details, and other details as may be specified by the Board from time to time.</td></tr>
+                <tr><td>(2) Front inside cover page shall contain only the following issue details:</td></tr>
+                <tr><td>a) The type of the offer document ("Draft Red Herring Prospectus"/"Draft Letter of Offer", "Red Herring Prospectus", "Shelf Prospectus", "Prospectus", "Letter of Offer", as applicable).</td></tr>
+                <tr><td>b) Date of the draft offer document or offer document.</td></tr>
+                <tr><td>c) Type of issuance ("book built" or "fixed price").</td></tr>
+                <tr><td>d) In case of a public issue, the following clause shall be incorporated in a prominent manner, below the title of the offer document: "Please read Section 32 of the Companies Act, 2013"</td></tr>
+                <tr><td>e) Name of the issuer, its logo, date and place of its incorporation, corporate identity number, address of its registered and corporate offices, telephone number, contact person, website address and e-mail address (where there has been any change in the address of the registered office or the name of the issuer, reference to the page of the offer document where details thereof are given).</td></tr>
+                <tr><td>f) Names of the promoter(s) of the issuer.</td></tr>
+                <tr><td>g) Nature, number and price of specified securities offered and issue size, as may be applicable, including any offer for sale by promoters or members of the promoter group or other shareholders.</td></tr>
+                <tr><td>h) Aggregate amount proposed to be raised through all the stages of offers made through a shelf prospectus.</td></tr>
+                <tr><td>i) In the case of the first issue of the issuer, the following clause on 'Risks in relation to the First Issue' shall be incorporated in a box format: "This being the first issue of the issuer, there has been no formal market for the securities of the issuer. The face value of the equity shares is (-----). The issue price/floor price/price band should not be taken to be indicative of the market price of the specified securities after the specified securities are listed. No assurance can be given regarding an active or sustained trading in the equity shares of the issuer nor regarding the price at which the equity shares will be traded after listing."</td></tr>
+                <tr><td>j) The following clause on 'General Risk' shall be incorporated in a box format: "Investment in equity and equity related securities involve a degree of risk and investors should not invest any funds in this offer unless they can afford to take the risk of losing their investment. Investors are advised to read the risk factors carefully before taking an investment decision in this offering. For taking an investment decision, investors must rely on their own examination of the issuer and the offer including the risks involved. The securities have not been recommended or approved by the Securities and Exchange Board of India (SEBI) nor does SEBI guarantee the accuracy or adequacy of this document. Specific attention of investors is invited to the statement of 'Risk factors' given on page number ..... under the section 'General Risks'."</td></tr>
+                <tr><td>k) The following clause on 'Issuer's Absolute Responsibility' shall be incorporated in a box format: "The issuer, having made all reasonable inquiries, accepts responsibility for and confirms that this offer document contains all information with regard to the issuer and the issue which is material in the context of the issue, that the information contained in the offer document is true and correct in all material aspects and is not misleading in any material respect, that the opinions and intentions expressed herein are honestly held and that there are no other facts, the omission of which make this document as a whole or any of such information or the expression of any such opinions or intentions misleading in any material respect. The selling shareholders accept responsibility for and confirm the statements made by them in this offer document to the extent of information specifically pertaining to them and their respective portion of the offered shares and assume responsibility that such statements are true and correct in all material respects and not misleading in any material respect"</td></tr>
+                <tr><td>l) Names, logos and addresses of all the lead manager(s) with their titles who have signed the due diligence certificate and filed the offer document with the Board, along with their telephone numbers, website addresses and e-mail addresses. (Where any of the lead manager(s) is an associate of the issuer, it shall disclose itself as an associate of the issuer and that its role is limited to marketing of the issue.)</td></tr>
+                <tr><td>m) Name, logo and address of the registrar to the issue, along with its telephone number, website address and e-mail address.</td></tr>
+                <tr><td>n) Issue schedule:</td></tr>
+                <tr><td>(i) Anchor bid period, if any</td></tr>
+                <tr><td>(ii) Date of opening of the issue</td></tr>
+                <tr><td>(iii) Date of closing of the issue</td></tr>
+                <tr><td>(iv) Date of earliest closing of the issue, if any</td></tr>
+                <tr><td>o) Credit rating, if applicable.</td></tr>
+                <tr><td>p) IPO grading, if any</td></tr>
+                <tr><td>q) Name(s) of the stock exchanges where the specified securities are proposed to be listed and the details of their in-principle approval for listing obtained from these stock exchange(s).</td></tr>
+                <tr><td>(b) Back cover pages: The back inside cover page and back outside cover page shall be kept blank.</td></tr>
+                <tr><td>(2) Table of Contents: The table of contents shall appear immediately after the front inside cover page.</td></tr>
+                <tr><td>(3) Definitions and abbreviations:</td></tr>
+                <tr><td>(A) Conventional or general terms</td></tr>
+                <tr><td>(B) Issue related terms</td></tr>
+                <tr><td>(C) Issuer and industry related terms</td></tr>
+                <tr><td>(D) Abbreviations</td></tr>
+                <tr><td>(4) Offer Document summary: This section shall contain summary of the following information, as applicable:</td></tr>
+                <tr><td>(A) Primary business of the Issuer and the industry in which it operates, in not more than 100 words each;</td></tr>
+                <tr><td>(B) Names of the promoters;</td></tr>
+                <tr><td>(C) Size of the issue disclosing separately size of the fresh issue and offer for sale;</td></tr>
+                <tr><td>(D) Objects of the issue in a tabular format;</td></tr>
+                <tr><td>(E) Aggregate pre-issue shareholding of the promoter and promoter group, selling shareholder(s) as a percentage of the paid-up share capital of the issuer;</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        function downloadCSV() {
+            const table = document.getElementById('dataTable');
+            const rows = table.querySelectorAll('tr');
+            let csv = '';
+            
+            rows.forEach(row => {
+                const cells = row.querySelectorAll('th, td');
+                const rowData = Array.from(cells).map(cell => {
+                    // Escape quotes and wrap in quotes if contains comma or quote
+                    let cellData = cell.textContent.replace(/"/g, '""');
+                    if (cellData.includes(',') || cellData.includes('"') || cellData.includes('\n')) {
+                        cellData = '"' + cellData + '"';
+                    }
+                    return cellData;
+                });
+                csv += rowData.join(',') + '\n';
+            });
+            
+            const blob = new Blob([csv], { type: 'text/csv' });
+            const url = window.URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'structured_points.csv';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            window.URL.revokeObjectURL(url);
+        }
+    </script>
+</body>
+</html>

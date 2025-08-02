@@ -1,0 +1,40 @@
+[
+  {
+    "id": "front_outside_cover_details",
+    "section": "COVER PAGE",
+    "description": "Front outside cover page shall contain issue and issuer details, details of selling shareholders in tabular format along with their average cost of acquisition and offer for sale details, and other details as may be specified by the Board from time to time.",
+    "required_phrases": [
+      "issue and issuer details",
+      "selling shareholders",
+      "average cost of acquisition",
+      "offer for sale"
+    ]
+  },
+  {
+    "id": "front_inside_cover_issue_details",
+    "section": "COVER PAGE",
+    "description": "Front inside cover page shall contain only the following issue details: type of the offer document; date; issuance type; public-issue clause; issuer’s name, logo, incorporation details; promoter names; security details; shelf prospectus amounts; first issue risks clause; general risk clause; issuer’s absolute responsibility clause; lead manager info; registrar info; issue schedule; credit rating; IPO grading; exchange listing info.",
+    "required_phrases": [
+      "type of the offer document",
+      "Date of the draft offer document",
+      "book built",
+      "fixed price",
+      "Please read Section 32",
+      "Name of the issuer",
+      "promoter",
+      "nature, number and price of specified securities",
+      "aggregate amount proposed to be raised",
+      "first issue",
+      "Risks in relation to the First Issue",
+      "General Risk",
+      "Issuer’s Absolute Responsibility",
+      "lead manager",
+      "registrar to the issue",
+      "Anchor bid period",
+      "Date of opening of the issue",
+      "Credit rating",
+      "IPO grading",
+      "stock exchanges"
+    ]
+  }
+]
